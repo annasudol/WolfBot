@@ -58,7 +58,6 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
 
 models
 
@@ -121,3 +120,4 @@ package.json
 
 #docker mongodb
 mongodb
+config.bat
